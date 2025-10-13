@@ -7,7 +7,7 @@
 --- 
 <div align="center">
 
-# 제목 ✨ My Tech Stack ✨
+#제목 ✨ My Tech Stack ✨
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 &nbsp;
