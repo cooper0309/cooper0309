@@ -23,7 +23,7 @@
 
 #### :raising_hand: I am a university student from South Korea.<br/>
   #### :fire: I aim to become a tesla engineer.<br/>
-  #### :⚡: my lol model is Elon musk
+  #### ⚡: my lol model is Elon musk
   <br/>
   <br/>
   
