@@ -17,6 +17,17 @@
 <br>
 <br>
 
+<div align="center">
+
+<h2> 👀 About Me </h2>
+
+#### :raising_hand: I am a university student from South Korea.<br/>
+  #### :fire: I aim to become a tesla engineer.<br/>
+  <br/>
+  <br/>
+  
+
+
 <h2>📊 My GitHub Stats 📊</h2>
 
 ![cooper0309's GitHub stats](https://github-readme-stats.vercel.app/api?username=cooper0309&show_icons=true&theme=transparent)
