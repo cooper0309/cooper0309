@@ -34,3 +34,7 @@
 
 </div>
 
+<h2> My top languages </h2>
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cooper0309)](https://github.com/cooper0309/github-readme-stats)
+
